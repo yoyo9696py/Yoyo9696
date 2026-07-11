@@ -1,0 +1,5 @@
+tkinter
+pyttsx3==2.90
+chatbotAI==0.3.1.3
+video-fx==2.0.1
+pyinstaller==6.1.0
